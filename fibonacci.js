@@ -11,8 +11,29 @@ function fibs(num) {
       }
   }
 
-  return result
+  return result;
 }
 
-let test = fibs(12);
+function fibsRec(num) {
+
+  if (num === 0) {
+    return []
+  }
+
+  if (num === 1) {
+    return [0]
+  }
+
+  if (num === 2) {
+    return [0, 1]
+  }
+
+  const previous = fibsRec(num - 1);
+  const next = previous[previous.length - 1] + previous[previous.length - 2];
+
+  return [...previous, next];
+}
+
+const test = fibsRec(8);
 console.log(test)
+
