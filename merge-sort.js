@@ -3,7 +3,7 @@ function mergeSort(array) {
     return array;
   }
 
-  let mid = array.length / 2;
+  let mid = Math.floor(array.length / 2);
   const left = array.slice(0, mid);
   const right = array.slice(mid);
 
